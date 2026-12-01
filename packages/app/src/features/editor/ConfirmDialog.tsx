@@ -6,7 +6,7 @@
  */
 
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { cardRepository } from '@/repositories/card.repository';
 import { syncBus } from '@/lib/sync/broadcast';
 import { useAppStore } from '@/stores';

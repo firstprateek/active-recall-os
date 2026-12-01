@@ -1,4 +1,4 @@
-import { Link, Outlet } from 'react-router-dom';
+import { Link, Outlet } from 'react-router';
 import { useTheme } from '@/hooks';
 import styles from './AppShell.module.css';
 

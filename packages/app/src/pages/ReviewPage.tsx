@@ -5,7 +5,7 @@
  * (fresh refs, fresh preflight, no leaked session state).
  */
 
-import { Navigate, useParams } from 'react-router-dom';
+import { Navigate, useParams } from 'react-router';
 import { ReviewFlow } from '@/features/review/ReviewFlow';
 
 export default function ReviewPage() {

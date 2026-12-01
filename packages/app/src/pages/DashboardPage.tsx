@@ -6,7 +6,7 @@
  */
 
 import { lazy, Suspense, useMemo } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { useDecks } from '@/hooks';
 import { useAppStore } from '@/stores';
 import { isDue } from '@/engine/sm2';

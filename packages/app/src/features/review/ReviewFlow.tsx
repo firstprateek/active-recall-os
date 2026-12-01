@@ -17,7 +17,7 @@
  */
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router';
 import type { Rating, ReviewResult } from '@/types/domain';
 import { useReviewSession } from '@/hooks';
 import { useAppStore } from '@/stores';
