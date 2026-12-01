@@ -7,7 +7,7 @@
  */
 
 import { useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import type { Rating, ReviewResult } from '@/types/domain';
 import { formatDuration } from '@/features/review/format';
 import styles from './SessionSummary.module.css';
